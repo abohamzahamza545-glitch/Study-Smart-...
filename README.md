@@ -190,7 +190,7 @@
         <div class="cartoon-banner">🎓 🌟 📚 🎒</div>
         <h1>StudySmart</h1>
         <div class="user-profile-circle">
-            <img src="1000467716.png" alt="البطلة">
+            <img src="1000467716.png" alt="الطالب">
         </div>
         
         <div class="input-wrapper">
